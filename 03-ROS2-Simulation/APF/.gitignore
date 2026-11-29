@@ -1,0 +1,26 @@
+# ROS 2 generated directories
+build/
+install/
+log/
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Virtual environments
+.venv/
+venv/
+
+# Generated simulation results
+apf_results/
+
+# Editor configuration
+.vscode/
+.idea/
